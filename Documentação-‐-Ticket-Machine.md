@@ -14,7 +14,7 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 
 ### 1.2 Diagrama dos Casos de Uso
 
-![Diagrama dos Casos de Uso](../Source%20Code%20Inspection/img/Casos%20de%20uso.png)
+![Casos de Uso](https://github.com/yuripopic/Source-Code-Inspection/blob/master/img/Casos%20de%20uso.png)
 
 ### 1.3 Especificação dos Casos de Uso
 
@@ -104,22 +104,22 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 
 ### 2.1 Diagrama de Classes Principal
 
-<img width="596" alt="Diagrama de Classes Principal" src="https://github.com/user-attachments/assets/34ed132e-3ef0-492d-ae15-40ab9cda762b">
+![Diagrama de Classes Principal](https://github.com/yuripopic/Source-Code-Inspection/blob/master/img/Diagrama%20de%20Classes%20Principal.png)
 
 ### 2.2 Diagrama de Classes de interação
 
-<img width="423" alt="Diagrama de Classes de interação" src="https://github.com/user-attachments/assets/8de15481-969a-40a0-9d76-9279cfec37ab">
+![Diagrama de Classes de interação](https://github.com/yuripopic/Source-Code-Inspection/blob/master/img/Diagrama%20de%20Classes%20de%20intera%C3%A7%C3%A3o.png)
 
 ### 2.3 Diagrama de Sequência – Inserir dinheiro
 
-<img width="611" alt="Diagrama de Sequência – Inserir dinheiro" src="https://github.com/user-attachments/assets/679a9a6e-5f50-4f79-8a46-3df8cc599218">
+![Diagrama de Sequência – Inserir dinheiro](https://github.com/yuripopic/Source-Code-Inspection/blob/master/img/Diagrama%20de%20Sequ%C3%AAncia%20%E2%80%93%20Inserir%20dinheiro.png)
 
 ### 2.4 Diagrama de Sequência – Solicitar bilhete
 
-<img width="611" alt="Diagrama de Sequência – Solicitar bilhete" src="https://github.com/user-attachments/assets/d03dbb58-bc79-495d-a718-a448bc0e4388">
+![Diagrama de Sequência – Solicitar bilhete](https://github.com/yuripopic/Source-Code-Inspection/blob/master/img/Diagrama%20de%20Sequ%C3%AAncia%20%E2%80%93%20Solicitar%20bilhete.png)
 
 ### 2.5 Diagrama de Sequência – Solicitar troco
 
-<img width="883" alt="Diagrama de Sequência – Solicitar troco" src="https://github.com/user-attachments/assets/2f0623b9-07c3-40de-9672-8efe26b947c5">
+![Diagrama de Sequência – Solicitar troco](https://github.com/yuripopic/Source-Code-Inspection/blob/master/img/Diagrama%20de%20Sequ%C3%AAncia%20%E2%80%93%20Solicitar%20troco.png)
 
 *É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.*
