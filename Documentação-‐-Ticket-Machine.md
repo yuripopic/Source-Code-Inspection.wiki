@@ -87,7 +87,7 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 | Sumário        | O troco é devolvido. Vale ressaltar que o troco também é em nota de papel-moeda. |
 | Complexidade   | Fácil                         |
 | Regras de Negócio | N/D                        |
-| Pré-condições  | N/D                           |
+| Pré-condições  | usuário precisa ter papelmoeda em conta                          |
 | Pós-condição   | O valor em nota de papel-moeda é devolvido e o saldo disponível é zerado. |
 | Pontos de Inclusão | N/D                       |
 | Pontos de Extensão | N/D                       |
